@@ -19,26 +19,30 @@ Welcome to the BlogSync wiki!
 
 ### 개발목적
 목적 : 본 플랫폼은 다음의 서비스를 제공한다.
-사용자 등록
+* 사용자 등록
 * 관리하고자 하는 블로그들 등록
 * 동기화 조건 설정
 * 동기화 이력 보여주기
 * 관리하는 블로그들의 댓글이나 피드백 모아서 보여주기
 
 ### 시스템 구성도
+
 ![image2014-6-29 16_55_55](https://cloud.githubusercontent.com/assets/6895272/9735447/e4fa27fa-5675-11e5-89ed-524f003bc902.png)
 
 ### 메뉴 구성도
+
 소개 랜딩페이지 - BlogSyncer를 클릭하면 랜딩페이지로 이동한다
 
 로그인 - 여러 provider id로 로그인 할 수 있다.
 
 ![mockup_blogsyncer_intro](https://cloud.githubusercontent.com/assets/6895272/9735457/f6ae8428-5675-11e5-8a90-a92f0764af57.png)
+
 블로그 그룹 설정 - 동기화하고자 하는 그룹을 설정한다.
 
 블로그 그룹 상세 설정 - 초기 버젼에서는 post 방법을 변경할 수는 없고, enable/disable만 할 수 있다. 방법은 운영에서 지정한다.
 
 ![mockup_blogsyncer_sync3](https://cloud.githubusercontent.com/assets/6895272/9735505/466b879a-5676-11e5-89ee-adaa8f0d0c1f.png)
+
 모아보기 : 사용자의 글 제목 기준으로 여러 provider의 피드백을 모아 볼 수 있다.
 
 히스토리 : 동기화 내용 및 에러 상황에 대하여 보여준다.
