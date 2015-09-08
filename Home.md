@@ -29,6 +29,23 @@ Welcome to the BlogSync wiki!
 
 ![image2014-6-29 16_55_55](https://cloud.githubusercontent.com/assets/6895272/9735447/e4fa27fa-5675-11e5-89ed-524f003bc902.png)
 
+* Model
+ * 사용자 정보 저장
+ * 블로그 동기 구조 저장.
+ * 글 리스트 및 피드백 정보 저장.
+* Controller
+ * Open API - web client에서 들어오는 요청을 받아서 처리 하는 모듈
+ * Passport - 각 블로그들과 oauth연결을 처리
+ * Scheduler - 정기적으로 사용자 블로그를 모니터링하여 변경 사항 체크
+ * GetContents - 업데이트 된 블로그에서 새글을 가지고 옴.
+ * PushContents - 새글을 동기화하고자 하는 블로그들에게 전달함.
+* View
+ * Blog Syncer 소개
+ * 로그인
+ * 사용 중인 블로그들 설정
+ * 동기화 이력 조회
+ * 관리중인 블로그들  패드백 정리
+
 ### 메뉴 구성도
 
 소개 랜딩페이지 - BlogSyncer를 클릭하면 랜딩페이지로 이동한다
@@ -55,15 +72,24 @@ Welcome to the BlogSync wiki!
 ### 프로그램 장기 발전 방안
 #### First Release
 주요 인기 service를 우선 지원하고 시장에 선보임.
+
 주변 사용자들로부터 피드백을 받으면서 기본 컨셉 개선.
+
 #### MLP
-모아보기 기능
-확장 정보 제공
-#### 서비스 확장
-다국어 지원
+모아보기 기능 - 사용자의 글 제목 기준으로 여러 provider의 피드백을 모아 볼 수 있다.
+
 hashtag기반의 사용자 관심 분야 추천.
+
+다수 국내 유저들에게 서비스하면서 안정성과, 피드백 개선
+
+#### 서비스 확장
+다국어 지원으로 해외 서비스로 확대
+
 social media 추가가 용이하도록 easy insert 기능 추가.
+
 #### 수익모델 적용.
 Socical Media에 유료 상품을 등록할 수 있는 유료서비스 지원
+
 모아보기 기능의 확장판 - 댓글이나 평가 뿐만 아니라, 접속자 수, 페이지 뷰, 각 블로그들 노출 비교, 블로그 합쳐서 가장 인기 있는 글등 추가 정보 제공 
+
 blog express - blog의 모든 글과 사진을 다른 서비스로 이동시키거나, 백업하는 기능 제공
